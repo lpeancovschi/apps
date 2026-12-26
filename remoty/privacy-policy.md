@@ -2,13 +2,13 @@
 layout: policy
 title: Privacy Policy
 app: "Remoty: Remote for Mac"
-source_id: "f4b73f262638f8e7"
+source_id: "233039cf433f86e3"
 ---
 Last updated: December 26, 2026
 
 This policy covers Remoty: Remote for Mac, which has two parts: the app for iPhone and iPad, and the free app for Mac.
 
-We do not collect any data from Remoty. It has no account, no advertising, no analytics and no tracking, and we do not run a server for it.
+Remoty does not collect any data about you. It has no account, no advertising, no analytics and no tracking, and we do not run a server for it.
 
 ## What passes between your phone and your Mac
 
@@ -53,9 +53,13 @@ The Mac app checks our website for new versions, by default once a day. The webs
 
 Apple handles payments for Remoty Pro. We do not receive your name, address or card details. Apple may give us sales reports that do not identify you. If you rate or review Remoty, you do so with Apple, and your review is public.
 
+## Emails you send us
+
+If you choose Send feedback, Remoty opens a new email in your mail app with the app version, the iOS or iPadOS version and the device model filled in. You can change or remove them, and nothing is sent until you send it. If you email us, we receive your email address and what you write. We use them only to answer you and to improve Remoty, and you can ask us to delete your message.
+
 ## Children
 
-Remoty does not collect data from anyone, including children.
+Remoty does not collect data about anyone, including children.
 
 ## Deleting your data
 
