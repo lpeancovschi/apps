@@ -1,0 +1,17 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Remoty</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sat, 26 Dec 2026 13:59:35 -0800</pubDate>
+            <link>https://lpeancovschi.github.io/apps/remoty/</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[The first version of Remoty for Mac.
+]]></description>
+            <enclosure url="https://github.com/lpeancovschi/apps/releases/download/remoty-mac-1.0/Remoty-1.0.dmg" length="2008213" type="application/octet-stream" sparkle:edSignature="o+PUYRXfpqxojgD7gKikrPxO7LpPAjnBFtyalTLqPBfpPffW46CsmdkHLIO1Qw1vaw1YZevHEcVbhf+P7/9jCA=="/>
+        </item>
+    </channel>
+</rss>

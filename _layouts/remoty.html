@@ -1,0 +1,95 @@
+<!doctype html>
+{% comment %}
+The layout of Remoty's page on the shared website. `fastlane mac build` writes the index.md that
+fills in the version and the download. Without a download, the page says the app isn't out yet.
+Once the iPhone app is in the App Store, put its address between the quotes below.
+{% endcomment %}{% assign iphone = "" %}
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remoty for Mac</title>
+<meta name="description" content="The free Mac app that lets you control your Mac from Remoty on your iPhone or iPad.">
+<meta name="theme-color" content="#EDF2EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1614" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--ground:#edf2ef;--surface:#fff;--ink:#10302b;--muted:#4f6b64;--line:#d0dcd6;--action:#103a34;--on-action:#fff}
+@media(prefers-color-scheme:dark){:root{--ground:#0b1614;--surface:#13221f;--ink:#e6f0eb;--muted:#92aba3;--line:#26403a;--action:#ffbd33;--on-action:#10302b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:1.0625rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+main{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+h1,h2{font-stretch:expanded;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.2rem,6vw,3.4rem);font-weight:750;letter-spacing:-.01em;margin:0 0 1rem}
+h2{font-size:1.4rem;margin:0 0 1rem}
+p{margin:0 0 1rem;max-width:36rem}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #f0a500;outline-offset:3px;border-radius:4px}
+.muted{color:var(--muted)}
+.top{display:grid;grid-template-columns:1fr minmax(0,20rem);gap:3.5rem;align-items:center;padding:4rem 0}
+.top img{display:block;width:100%;height:auto;border-radius:1.5rem;border:1px solid var(--line)}
+.icon{width:4.5rem;height:4.5rem;margin:0 0 1.5rem -.35rem}
+.top .icon{border:0;border-radius:0;width:4.5rem}
+.button{display:inline-block;margin:.75rem 0 1rem;padding:.9rem 1.6rem;border-radius:1rem;background:var(--action);color:var(--on-action);font-weight:650;text-decoration:none}
+section{padding:2.5rem 0;border-top:1px solid var(--line)}
+ol,ul{margin:0;padding-left:1.4rem;max-width:38rem}
+li{margin:0 0 .75rem;padding-left:.3rem}
+li::marker{color:var(--muted)}
+footer{padding:2rem 0 4rem;border-top:1px solid var(--line)}
+footer a{margin-right:1.25rem}
+@media(max-width:44rem){.top{grid-template-columns:1fr;gap:2.5rem;padding:2.5rem 0}.top picture{max-width:20rem}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+<div>
+<img class="icon" src="icon.png" alt="" width="72" height="72">
+<h1>Your Mac, in your pocket</h1>
+<p>Run commands, switch apps and use your Mac’s screen from your iPhone or iPad. This is the free Mac app that Remoty on your phone connects to.</p>
+{% if page.download %}
+<a class="button" href="{{ page.download }}">Download for Mac</a>
+<p class="muted">Version {{ page.version }}. Needs macOS 14 or later. Works on Macs with Apple silicon or Intel.</p>
+{% else %}
+<p><strong>The Mac app isn’t available yet.</strong> It will need macOS 14 or later.</p>
+{% endif %}
+</div>
+<picture>
+<source srcset="terminal-dark.webp" media="(prefers-color-scheme: dark)">
+<img src="terminal-light.webp" width="660" height="932" alt="Remoty on an iPhone, showing two test runs on the Mac: one failed, the next passed.">
+</picture>
+</div>
+
+<section>
+<h2>You need both apps</h2>
+<p>The Mac app does nothing without Remoty on an iPhone or iPad with iOS 17 or later.
+{% if iphone != "" %}<a href="{{ iphone }}">Get it from the App Store</a>.{% endif %}
+The iPhone app is free to use, with an optional subscription that removes its limits.</p>
+</section>
+
+<section>
+<h2>Set it up</h2>
+<ol>
+<li>Open the download and drag Remoty to your Applications folder.</li>
+<li>Open Remoty. A guide explains the two permissions macOS asks about. The command line works without them.</li>
+<li>Scan the code on your Mac with Remoty on your phone.</li>
+</ol>
+</section>
+
+<section>
+<h2>Good to know</h2>
+<ul>
+<li>Your phone connects straight to your Mac. There is no account, and no Remoty server in between.</li>
+<li>A paired phone can do anything you can do on this Mac, so pair only your own. You can remove a phone at any time.</li>
+<li>Both devices need to be on the same network. To connect from elsewhere, install Tailscale, a separate service, on both.</li>
+<li>The Mac has to be awake.</li>
+<li>Remoty checks this website for updates and asks before it installs one. You can turn the checks off.</li>
+</ul>
+</section>
+<footer>
+<p>Questions or problems? Email <a href="mailto:{{ site.contact }}">{{ site.contact }}</a></p>
+<a href="privacy-policy">Privacy policy</a><a href="../">Other apps</a>
+</footer>
+</main>
+</body>
+</html>
