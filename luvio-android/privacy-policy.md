@@ -2,7 +2,7 @@
 layout: policy
 title: Privacy Policy
 app: "Luvio: Learn Languages"
-source_id: "526164fbf9b3a78a"
+source_id: "1950c3c03e080278"
 ---
 Effective date: December 26, 2026
 
@@ -36,7 +36,11 @@ To speak text, the app sends it through our Cloudflare backend to Inworld. This 
 
 Personal details you include in a conversation become part of the text sent. Avoid including information you do not want these services to process.
 
-Our backend processes these requests to provide replies and speech. It does not store conversation text, microphone recordings, or generated audio in its database. It does not maintain a server transcript or audio archive. OpenAI, Inworld, and Cloudflare have their own processing and retention practices; the backend retention periods below do not describe those providers’ practices.
+Our backend processes these requests to provide replies and speech. Apart from replies you report, it does not store conversation text, microphone recordings, or generated audio in its database. It does not maintain a server transcript or audio archive. OpenAI, Inworld, and Cloudflare have their own processing and retention practices; the backend retention periods below do not describe those providers’ practices.
+
+## Reported replies
+
+If you report a reply of the tutor, the app sends that reply, the reason you chose, and the language you are learning to our backend. What you said is not sent with it, although a reply can repeat your words. The backend stores the report with your installation key and the time, so that we can review the tutor’s replies and limit misuse. Reports are deleted after 90 days.
 
 Provider information:
 
@@ -60,22 +64,26 @@ Cloudflare receives network information, including your IP address, when you con
 
 Google Play processes purchases and charges your Google Play account. Luvio does not receive your payment card number, billing address, Google Account password, or Google Account email.
 
-The app checks purchases with Google Play and sends the purchase token to our Cloudflare backend. The backend verifies it with the Google Play Developer API. It retains the purchase token, subscription expiration and access status, verification time, and the association with registered installations. This lets a verified subscription provide access after purchase or restore, including on another installation.
+The app checks purchases with Google Play and sends the purchase record it receives, with Google’s signature, to our Cloudflare backend. The record contains the order number, the product, the time of purchase, the purchase token, and the state of the subscription. The backend checks the signature and does not keep the record. It keeps a fingerprint (a one-way hash) of the purchase token, linked to the installation, and the time when access ends. Access lasts one day at a time and is renewed when the app checks with Google Play again, including on another installation.
+
+Google’s app reviewers can open Luvio Plus with a review code. The backend then keeps the installation key and the time when that access ends.
 
 ## How long backend records remain
 
 - Sessions expire after 15 minutes and authentication challenges after 2 minutes. Expired records become eligible for cleanup shortly afterward.
 - IP-based authentication rate-limit counters expire after 10 minutes. Other short-lived security counters can expire sooner.
 - Request and replay-prevention records become eligible for cleanup after 7 days.
+- Reported replies are deleted after 90 days, even if the service is not used.
+- The fingerprint of a Google Play purchase becomes eligible for cleanup when its access ends, one day after the last check. Request records linked to it follow the 7-day period above.
 - Daily voice-preview counters become eligible for cleanup after about 8 days.
 
-Cleanup runs during later authentication requests, so records may remain beyond these periods if the service is not used. Installation keys and verification counters, free-lesson identifiers, and subscription records have no automatic deletion period. They remain to maintain security and feature access unless removed in response to a request or an operational change.
+Except for reported replies, cleanup runs during later authentication requests, so records may remain beyond these periods if the service is not used. Installation keys and verification counters, free-lesson identifiers, and records of review access have no automatic deletion period. They remain to maintain security and feature access unless removed in response to a request or an operational change.
 
 ## Your choices and deletion
 
 You can type instead of speaking, turn spoken replies and reminders off, and change microphone and notification permissions in Android settings. You can withdraw AI data-sharing permission in Luvio Settings to stop future text requests to the online tutor and speech services. Withdrawing permission does not remove information already processed.
 
-Deleting Luvio removes the app’s local learning data and its security key. A copy already in your Google backup follows your Google Account; you can delete backups in Google Drive or in Android settings. Deleting the app does not automatically delete backend installation, lesson-access, or subscription records, and it does not cancel a Google Play subscription.
+Deleting Luvio removes the app’s local learning data and its security key. A copy already in your Google backup follows your Google Account; you can delete backups in Google Drive or in Android settings. Deleting the app does not automatically delete backend installation or lesson-access records, or replies you reported, and it does not cancel a Google Play subscription.
 
 To request access, correction, or deletion of backend information, contact appcontactap@gmail.com. Because Luvio has no sign-in account or email profile, we may need your help to identify the relevant installation or purchase records. Provider-held information is also subject to the providers’ policies and applicable rights.
 
