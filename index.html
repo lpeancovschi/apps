@@ -1,0 +1,11 @@
+---
+layout: default
+title: Apps
+---
+<h1>Apps</h1>
+<ul class="apps">
+{% assign apps = site.pages | where: "layout", "app" | sort: "app" %}
+{% for a in apps %}<li><a href="{{ a.url | remove_first: '/' }}">{{ a.app | escape }}</a> <a href="{{ a.url | remove_first: '/' }}privacy-policy">Privacy policy</a></li>
+{% endfor %}{% for a in site.data.elsewhere %}<li><span>{{ a.name | escape }}</span> <a href="{{ a.privacy }}">Privacy policy</a></li>
+{% endfor %}</ul>
+<p class="dim" style="margin-top:2rem">Contact: <a href="mailto:{{ site.contact }}">{{ site.contact }}</a></p>

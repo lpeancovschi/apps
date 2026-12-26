@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Publish or update one app's privacy policy, then wait until it is live.
+
+  bin/publish-policy <slug> "<App name>" <policy.md> [--dry-run]
+
+The live link is https://lpeancovschi.github.io/apps/<slug>/privacy-policy
+Never change a slug after a store or an app links to it.
+"""
+import hashlib, json, pathlib, re, subprocess, sys, time, urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+BASE = "https://lpeancovschi.github.io/apps/"
+
+def git(*a):
+    return subprocess.run(["git", "-C", str(ROOT), *a], check=True, text=True, capture_output=True).stdout.strip()
+
+def main():
+    dry = "--dry-run" in sys.argv
+    args = [a for a in sys.argv[1:] if a != "--dry-run"]
+    if len(args) != 3:
+        sys.exit(__doc__)
+    slug, name, source = args
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug):
+        sys.exit("The slug may hold only lowercase letters, digits and single hyphens.")
+    text = pathlib.Path(source).read_text(encoding="utf-8").strip()
+    text = re.sub(r"\A# .*\n+", "", text)  # the page adds its own title
+    problems = []
+    if text.startswith("---"):
+        problems.append("remove the front matter")
+    if not re.search(r"^(Last updated|Effective date): \w+ \d{1,2}, \d{4}", text, re.M):
+        problems.append('add a line such as "Last updated: December 25, 2026"')
+    if not re.search(r"[\w.+-]+@[\w-]+\.\w+", text):
+        problems.append("add a contact email")
+    if re.search(r"TODO|TBD|\{\{|\{%|<[A-Za-z ]+>|\[[^\]]+\](?!\()", text):
+        problems.append("fill in the placeholders")
+    if problems:
+        sys.exit("Not published: " + "; ".join(problems) + ".")
+
+    if not dry:
+        if git("status", "--porcelain"):
+            sys.exit("Not published: this checkout has uncommitted changes.")
+        git("pull", "--ff-only", "-q", "origin", "main")
+    source_id = hashlib.sha256((name + "\n" + text).encode()).hexdigest()[:16]
+    page = (f"---\nlayout: policy\ntitle: Privacy Policy\napp: {json.dumps(name, ensure_ascii=False)}\n"
+            f"source_id: \"{source_id}\"\n---\n{text}\n")
+    if dry:
+        print(page)
+        return
+    folder = ROOT / slug
+    folder.mkdir(exist_ok=True)
+    (folder / "privacy-policy.md").write_text(page, encoding="utf-8")
+    home = folder / "index.md"
+    if not home.exists():
+        home.write_text(f"---\nlayout: app\ntitle: Support\napp: {json.dumps(name, ensure_ascii=False)}\n---\n", encoding="utf-8")
+    listed = ROOT / "_data" / "elsewhere.yml"
+    lines = listed.read_text(encoding="utf-8").splitlines(True)
+    listed.write_text("".join(l for l in lines if f'name: "{name}"' not in l), encoding="utf-8")
+    git("add", slug, "_data/elsewhere.yml")
+    if git("status", "--porcelain"):
+        git("commit", "-q", "-m", f"Publish privacy policy for {name}")
+    git("push", "-q", "origin", "main")
+
+    url = f"{BASE}{slug}/privacy-policy"
+    deadline = time.time() + 240
+    while time.time() < deadline:
+        try:
+            with urllib.request.urlopen(f"{url}?v={time.time():.0f}", timeout=15) as r:
+                if source_id in r.read().decode():
+                    print(f"Live: {url}\nSupport page: {BASE}{slug}/")
+                    return
+        except OSError:
+            pass
+        time.sleep(5)
+    sys.exit(f"Pushed, but {url} does not show the new text after 4 minutes. "
+             "Check: gh api repos/lpeancovschi/apps/pages/builds/latest")
+
+main()

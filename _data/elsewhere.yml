@@ -1,0 +1,9 @@
+# Apps whose policy is still on another site. publish-policy removes an app
+# from this list when its policy moves here under the same name.
+- {name: "Claviora: Piano Lessons", privacy: "https://sites.google.com/view/claviora/privacy-policy"}
+- {name: "Folio - PDF Editor & Reader", privacy: "https://sites.google.com/view/folio-pdf-editor/privacy-policy"}
+- {name: "Penwright: Vector Design", privacy: "https://sites.google.com/view/penwright/privacy-policy"}
+- {name: "Pixel Perfect: Photo Editor", privacy: "https://sites.google.com/view/pixelperfectapp/privacy-policy"}
+- {name: "Simple Beats: Beat Maker", privacy: "https://sites.google.com/view/simple-beats/privacy-policy"}
+- {name: "Strumwell: Learn Guitar", privacy: "https://sites.google.com/view/strumwell/privacy-policy"}
+- {name: "Waveflow – Music & Beat Maker", privacy: "https://sites.google.com/view/waveflow-music-studio/privacy-policy"}

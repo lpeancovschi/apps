@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.app %}{{ page.app | escape }} – {% endif %}{{ page.title | escape }}</title>
+{% if page.source_id %}<meta name="policy-source" content="{{ page.source_id }}">{% endif %}
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--dim:#5f6066;--line:#dcdce0;--link:#0a58ca}
+@media(prefers-color-scheme:dark){:root{--bg:#161618;--fg:#ececee;--dim:#a5a6ad;--line:#37373c;--link:#7fb2ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem 4rem;overflow-wrap:break-word}
+h1{font-size:2rem;line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.2rem;margin:2rem 0 .4rem}
+p{margin:0 0 1rem}
+a{color:var(--link)}
+nav{margin-bottom:2rem;font-size:.95rem}
+.apps{list-style:none;padding:0;margin:0}
+.apps li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1.5rem;padding:.8rem 0;border-top:1px solid var(--line)}
+.dim{color:var(--dim)}
+</style>
+</head>
+<body><main>
+{{ content }}
+</main></body>
+</html>
