@@ -2,13 +2,13 @@
 layout: policy
 title: Privacy Policy
 app: "Maquette: Design & Video"
-source_id: "260e8d7c0ffc5e58"
+source_id: "15a79fef1498a7a9"
 ---
 Last updated: December 26, 2026
 
 This policy covers Maquette: Design & Video for iPhone, iPad, Mac and Android.
 
-Maquette has no account, no advertising and no tracking, and we do not run a server for it. We do not receive your designs, photos, videos or music. Two features contact other services: the free photo search and, on Android, the background removal tool. Both are described below.
+Maquette has no account, no advertising and no tracking, and we do not run a server for it. We do not receive your designs, photos, videos or music. Three features contact other services: the free photo search, Maquette Pro subscriptions and, on Android, the background removal tool. They are described below.
 
 ## Your designs and files
 
@@ -23,6 +23,10 @@ When you search for free photos, your search words are sent to [Openverse](https
 ## Removing backgrounds
 
 Backgrounds are removed on your device, and your photos are not uploaded for this. On Android, the tool is provided by Google ML Kit through Google Play services. Google downloads it the first time and may receive technical information, such as your device model, app version, an installation identifier, and performance and error reports. It handles this under [Google's privacy policy](https://policies.google.com/privacy).
+
+## Subscriptions
+
+Maquette Pro is an optional subscription. Apple or Google handles the purchase and your payment details under its own privacy policy, and we never receive your card or account details. The app asks the store which plans are available and whether a subscription is active, and keeps that answer on your device. Google Play's billing software can also send technical and diagnostic information to Google. Apple and Google give us sales reports that do not name you.
 
 ## Writing help
 
