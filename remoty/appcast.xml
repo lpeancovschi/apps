@@ -3,6 +3,17 @@
     <channel>
         <title>Remoty</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Sun, 27 Dec 2026 09:10:58 -0800</pubDate>
+            <link>https://leobuilds.app/remoty/</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Remoty has a new home at [leobuilds.app/remoty](https://leobuilds.app/remoty/). Updates now come from there.
+]]></description>
+            <enclosure url="https://github.com/lpeancovschi/apps/releases/download/remoty-mac-1.0.1/Remoty-1.0.1.dmg" length="2008098" type="application/octet-stream" sparkle:edSignature="+jhVwQH4+rJh36KZqHMBzK6lryRD+BRKBtStyyH+1GfRnkWLAm2nPOh1YZoopZIe7gLkIXWjgWkcunECluO4Cg=="/>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Sat, 26 Dec 2026 13:59:35 -0800</pubDate>
             <link>https://lpeancovschi.github.io/apps/remoty/</link>
