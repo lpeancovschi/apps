@@ -1,0 +1,5 @@
+- {id: music, name: "Music and languages", line: "Learn an instrument, make a song, hold a conversation."}
+- {id: work, name: "Work and documents", line: "Paperwork that is finished before you leave the desk, or the site."}
+- {id: create, name: "Design, photo and video", line: "Make something, tidy it up and send it."}
+- {id: life, name: "Home, health and outdoors", line: "Dinner, drinks, houseplants, workouts and the next hike."}
+- {id: games, name: "Games", line: "Racing, puzzles and one very small landing pad."}

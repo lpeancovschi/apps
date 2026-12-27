@@ -1,0 +1,542 @@
+# One entry per published app. The page of an app is the folder with the same
+# slug. Pictures are in assets/apps/<slug>/: icon.webp, 1.webp, 2.webp and so on.
+# `shots` is how many pictures there are; `wide` says that they are landscape,
+# and then card.webp is a tighter crop for the home page.
+# `ios` is the number in the App Store address, `play` the Google Play package.
+# A privacy-policy.md in the app's folder wins over `privacy`.
+- slug: waveflow
+  group: music
+  name: Waveflow
+  tagline: A music studio that goes from the first loop to the finished mix.
+  intro: Record a melody on your iPhone, build a beat around it on iPad and finish the mix on Mac. Recording, sound design and multitrack editing live in one app on each device.
+  bg: "#1b1533"
+  fg: "#ffffff"
+  ios: 6848783871
+  play: com.waveflow.studio
+  runs: iPhone, iPad, Mac and Android
+  price: Free, with an optional subscription
+  privacy: https://sites.google.com/view/waveflow-music-studio/privacy-policy
+  shots: 5
+  points:
+    - [Build the beat, "Tap it on drum pads, program it in the step sequencer or draw it in the piano roll. All three work on the same notes."]
+    - [Keep the best take, "Loop a section, record up to ten takes, compare them on separate tracks and crossfade the joins."]
+    - [Design your own sound, "Explore wavetable, FM and granular synthesis, or map a recording across the keyboard."]
+    - [Start for free, "Record, edit and mix on up to 8 tracks. Waveflow Pro adds exports of the mix, stems and MIDI."]
+- slug: simple-beats
+  group: music
+  name: Simple Beats
+  tagline: Make a beat in seconds, then turn it into a song.
+  intro: Pick a style, press play and change anything you like. Simple Beats is a drum machine, sampler and small studio that stays easy from the first tap.
+  bg: "#ff6f61"
+  fg: "#17100f"
+  ios: 6851499818
+  play: com.peancovschi.simplebeats
+  runs: iPhone, iPad, Mac and Android
+  price: Free, with an optional subscription
+  privacy: https://sites.google.com/view/simple-beats/privacy-policy
+  shots: 6
+  points:
+    - [Tap out the drums, "Place steps with their own volume, chance, rolls and pitch, or play the pads with your fingers and record it."]
+    - [Never hit a wrong note, "Play melodies in the key of your beat, then edit basslines and chords in the piano roll."]
+    - [Sample anything, "Record a sound with the microphone, chop it into slices and play it as part of the beat."]
+    - [Yours alone, "No account and no ads. Your beats are saved on your device."]
+- slug: claviora
+  group: music
+  name: Claviora
+  tagline: A piano, a teacher and a practice room.
+  intro: Play your first tune in a few minutes, or sit down to work on scales in every key and the opening of the Moonlight Sonata.
+  bg: "#c22f4c"
+  fg: "#ffffff"
+  ios: 6851894852
+  play: com.home.claviora
+  runs: iPhone, iPad, Mac and Android
+  price: Free, with an optional subscription
+  privacy: https://sites.google.com/view/claviora/privacy-policy
+  shots: 6
+  points:
+    - [Start from zero, "41 short lessons go from finding middle C to reading both hands. Each one asks you to play."]
+    - [31 pieces to learn, "Follow falling notes, sheet music or both. Slow the music down, or have it wait for the right key."]
+    - [Practice properly, "Scales and arpeggios with fingering, sight-reading in eight levels, ear training and a chord finder."]
+    - [Use the piano you have, "Play on screen, on a MIDI keyboard, or on an acoustic piano that Claviora hears through the microphone."]
+- slug: strumwell
+  group: music
+  name: Strumwell
+  tagline: Learn guitar from the first chord to the first solo.
+  intro: Strumwell listens while you play and tells you when it sounds right. Lessons, songs, a tuner and a backing band are all in one place.
+  bg: "#0f6e52"
+  fg: "#ffffff"
+  ios: 6851911097
+  play: com.home.strumwell
+  runs: iPhone, iPad and Android
+  price: Free, with an optional subscription
+  privacy: https://sites.google.com/view/strumwell/privacy-policy
+  shots: 6
+  points:
+    - [41 short lessons, "Eleven courses cover holding the guitar, chords, rhythm, fingerstyle, blues and lead."]
+    - [Play songs you know, "Slow them down, change the key, use a capo and loop the hard bars. Or paste in your own lyrics and chords."]
+    - [Jam with a band, "Pick from 12 styles with bass, drums and rhythm guitar, and see the notes that fit as the chords change."]
+    - [Works offline, "What you play is analyzed on your device and never leaves it."]
+- slug: luvio
+  group: music
+  name: Luvio
+  tagline: Practice a new language out loud with an AI tutor.
+  intro: The tutor explains a grammar rule, then asks you to use it in conversation. You speak your answer and hear the reply.
+  bg: "#143529"
+  fg: "#ffffff"
+  ios: 6832033682
+  play: com.home.luvio
+  runs: iPhone, iPad and Android
+  price: Free to try, with an optional subscription
+  privacy: https://luvio-api-production.resumebuilder.workers.dev/privacy
+  shots: 6
+  points:
+    - [Speak from day one, "Start with your first sentences or work through advanced grammar, always in conversation."]
+    - [More than Spanish, "Italian, French, German, Portuguese, Japanese, Korean, Mandarin and more."]
+    - [Corrections that make sense, "Mistakes are explained in the language you already speak. Tap any word for a translation."]
+    - [Try it first, "Three speaking lessons are free and you can replay them anytime."]
+- slug: resume-builder
+  group: work
+  name: Professional Resume Builder
+  short: Resume Builder
+  tagline: A resume you are glad to send, made on your phone.
+  intro: Every new resume opens with a finished example, so you edit instead of facing a blank page. Change the template whenever you like without retyping a word.
+  bg: "#17414a"
+  fg: "#ffffff"
+  ios: 1358430976
+  play: com.home.resumebuilder
+  runs: iPhone, iPad and Android
+  price: Free to create and preview, paid export
+  rating: "4.6"
+  ratings: "1,150"
+  shots: 6
+  points:
+    - [31 templates, "From quiet and classic to bold type and warm color. Switch layouts and keep your words."]
+    - [One for every role, "Save several versions and tailor each one to the job."]
+    - [Shape it your way, "Add custom sections and fields, reorder them, or fill them in with voice typing."]
+    - [Share the PDF, "Send a copy or save it to Files when it is ready."]
+- slug: invoicer
+  group: work
+  name: Invoice Maker & Quote Builder
+  short: Invoice Maker
+  tagline: Send a polished invoice before you leave the job.
+  intro: Set up your business once, then turn work into a client-ready PDF in a few taps. Clients, items and payment details are there the next time you need them.
+  bg: "#b93c0d"
+  fg: "#ffffff"
+  ios: 1538355349
+  play: com.home.invoicer
+  runs: iPhone, iPad and Android
+  price: Free to download
+  rating: "4.7"
+  ratings: "183"
+  shots: 5
+  points:
+    - [Build it as you work, "Add clients, line items, discounts, tax, photos and a signature."]
+    - [Choose the style, "Preview the PDF templates with your own details before you pick one."]
+    - [See what's been paid, "Open, overdue and paid invoices at a glance."]
+    - [Bill in many languages, "The iPhone app is available in more than 30 languages."]
+- slug: folio
+  group: work
+  name: Folio
+  tagline: Read, sign, fix and organize PDFs.
+  intro: Scan a paper form, fill it in and sign it on your iPhone or iPad. Folio keeps an editable copy for you.
+  bg: "#2148dc"
+  fg: "#ffffff"
+  ios: 6847435431
+  runs: iPhone and iPad
+  price: Free, with an optional subscription for exports
+  privacy: https://sites.google.com/view/folio-pdf-editor/privacy-policy
+  shots: 6
+  points:
+    - [Mark up and sign, "Highlight, draw, leave notes, fill in form fields and add your signature."]
+    - [Put pages in order, "Merge files, drag pages into place, rotate a sideways scan or extract just what you need."]
+    - [Change the words, "Replace text on the page, or redact it and save a copy without what you covered."]
+    - [Compare two versions, "Slide between two documents or highlight the differences."]
+- slug: technician-reports
+  group: work
+  name: Technician Reports
+  tagline: Turn a service visit into a PDF your customer can use.
+  intro: Check each part as you work, photograph any issues and finish the report before you leave the site. Built for solo technicians who maintain fitness equipment.
+  bg: "#1c3d63"
+  fg: "#ffffff"
+  ios: 6847714020
+  runs: iPhone, iPad and Mac
+  price: Free for up to 10 customers
+  privacy: https://sites.google.com/view/technicianreports/privacy-policy
+  shots: 6
+  points:
+    - [Know the machine, "Keep each customer's locations and equipment together, with make, model and serial number."]
+    - [Reuse your checklists, "Start with treadmills, bikes, ellipticals, rowers and strength machines, or write your own."]
+    - [Show what needs fixing, "Attach a photo and a note to the exact part."]
+    - [Work offline, "Save a draft, finish it later and look up past visits without a signal."]
+- slug: remoty
+  group: work
+  name: Remoty for Mac
+  tagline: Your Mac, in your pocket.
+  intro: The free Mac app that Remoty on your phone connects to.
+  bg: "#103a34"
+  fg: "#ffffff"
+  runs: Mac
+  price: Free
+  own_page: true
+  image: remoty/terminal-light.webp
+  shots: 1
+- slug: maquette
+  group: create
+  name: Maquette
+  tagline: Posters, posts, slides and logos, from a template or a blank page.
+  intro: Start with a finished design and make it yours. Maquette works without an account, and your designs stay on your device.
+  bg: "#f6512b"
+  fg: "#17100f"
+  play: com.home.maquette
+  runs: Android
+  price: Free to download
+  shots: 5
+  points:
+    - [57 templates, "Social posts, flyers, resumes, menus, presentations and more."]
+    - [Edit everything, "72 font families, gradients, curved text, filters, charts, QR codes and freehand drawing."]
+    - [Add video and music, "Trim clips, animate the page and pick from eight original loops."]
+    - [Share anywhere, "Save as PNG, JPG, PDF, MP4 or GIF, or present full screen."]
+- slug: cuts
+  group: create
+  name: Cuts
+  tagline: Turn five trip photos into a travel reel.
+  intro: Choose a vertical template, add your shots and export in 1080p. Each template brings its own timing, layout and motion.
+  bg: "#1a160c"
+  fg: "#ffffff"
+  ios: 6826961654
+  runs: iPhone and iPad
+  price: Free for the first five exports
+  privacy: https://sites.google.com/view/cuts-app/privacy-policy
+  shots: 5
+  points:
+    - [37 templates, "Travel reels, photo dumps, lookbooks and open-house walkthroughs."]
+    - [Edit on a timeline, "Swap shots, trim or split a clip and adjust its volume. The template keeps the edit in time."]
+    - [Words with character, "Choose a font, then add an outline, glow or shadow and animate it in."]
+    - [Grade every clip, "Warm up a shot, go black and white or give the whole reel a faded look."]
+- slug: redacted
+  group: create
+  name: Redacted
+  tagline: Keep the moment. Hide the details.
+  intro: Cover faces, names and numbers in a photo before you share it. Everything happens on your device.
+  bg: "#101214"
+  fg: "#ffffff"
+  ios: 993291217
+  runs: iPhone and iPad
+  price: Paid app
+  shots: 5
+  points:
+    - [Solid by default, "Masks remove the pixels instead of just blurring them."]
+    - [Smart Scan, "It finds faces and text on the device and suggests what to cover. You have the final say."]
+    - [Clean copies, "Exports are flattened, with the photo's metadata stripped. Your original stays untouched."]
+    - [Private, "No accounts, no analytics and no uploads."]
+- slug: editable-studio
+  group: create
+  name: Editable Studio
+  tagline: Draw, point and write on any image or PDF.
+  intro: Bring in a photo, open a document or start with a blank canvas, then make your mark with a finger or Apple Pencil.
+  bg: "#2b3d36"
+  fg: "#ffffff"
+  ios: 1107378505
+  runs: iPhone and iPad
+  price: Paid app
+  shots: 5
+  points:
+    - [Annotate, "Arrows, boxes, circles, highlights, text notes and layered images."]
+    - [Every page, "Work across multipage PDFs and add more pages from your files."]
+    - [Stays editable, "Projects live in a searchable library on your device, and originals are never overwritten."]
+    - [Ready to share, "Export every page as a PDF, or the current one as PNG or JPEG."]
+- slug: plant-care
+  group: life
+  name: Plant Care
+  tagline: Name any plant from a photo, then keep it alive.
+  intro: Identify a plant with the camera, read how to look after it and get a reminder when it needs water.
+  bg: "#0d4a33"
+  fg: "#ffffff"
+  ios: 1610611017
+  play: com.home.plantcare
+  runs: iPhone, iPad and Android
+  price: Free to download
+  rating: "4.6"
+  ratings: "31"
+  privacy: https://www.plantapp.info/terms-and-conditions
+  shots: 6
+  points:
+    - [Care guides, "Light, water, soil, feeding, pruning, repotting and propagation for each plant."]
+    - [Watering reminders, "Choose a day and a time that suits the plant."]
+    - [See it before you buy, "Place a life-size 3D plant in your room on iPhone or iPad."]
+    - [Spot trouble early, "Learn to recognize and manage common pests and diseases."]
+- slug: clean-plate
+  group: life
+  name: Clean Plate
+  tagline: More than 8,000 recipes, sorted by what you feel like.
+  intro: Find dinner by cuisine, by diet or by what is already in the kitchen, then follow it one clear step at a time.
+  bg: "#ffc628"
+  fg: "#17120a"
+  ios: 6739671911
+  play: com.cleanplate.cleanplateandroid
+  runs: iPhone, iPad and Android
+  price: Free to download
+  privacy: https://sites.google.com/view/cleanplateapp/privacy-policy
+  shots: 6
+  points:
+    - [Cook with what you have, "Pick your ingredients and see the recipes that use them."]
+    - [Browse the world, "Italian, Mexican, French, Greek, Indian and more."]
+    - [Eat your way, "Filter for vegetarian, gluten-free, low-carb or dairy-free."]
+    - [Know what's in it, "Each recipe comes with its nutritional information."]
+- slug: one-shot
+  group: life
+  name: One Shot
+  tagline: The cocktail you can make tonight.
+  intro: Tick the bottles you have and One Shot shows the cocktails you can mix, with ingredients and steps for each.
+  bg: "#d8d2ee"
+  fg: "#1a1524"
+  ios: 6448238965
+  runs: iPhone and iPad
+  price: Free to download
+  privacy: https://sites.google.com/view/oneshotapp/privacy-policy
+  shots: 4
+  points:
+    - [Start from your shelf, "Choose your ingredients, or see what is only one bottle away."]
+    - [Browse by spirit, "Pick a base and find what goes with it."]
+    - [Clear steps, "Measures and method on one screen."]
+    - [Save favorites, "Keep the good ones for next time."]
+- slug: lost-trail
+  group: life
+  name: Lost Trail
+  tagline: Find a hike, and people to walk it with.
+  intro: See hiking events and trails near you on a map, join one or host your own.
+  bg: "#336a28"
+  fg: "#ffffff"
+  ios: 6444387044
+  play: com.home.lost_trail
+  runs: iPhone, iPad and Android
+  price: Free to download
+  privacy: https://losttrail.app/privacy
+  shots: 4
+  points:
+    - [Discover what's near, "Filter by date and check the route, the weather and who is going."]
+    - [Host your own, "Set a meeting spot, attach a trail or draw a route, and keep it public or private."]
+    - [Stay in touch, "Message friends, invite people and comment on events."]
+    - [Share the day, "Add photos from the trail."]
+- slug: tabata-timer
+  group: life
+  name: Tabata Workout Timer
+  short: Tabata Timer
+  tagline: See every second of the set.
+  intro: A clear clock for every interval, on your phone or your watch, with the next move on screen before the rest ends.
+  bg: "#1f2d24"
+  fg: "#ffffff"
+  ios: 1592177691
+  runs: iPhone, iPad and Apple Watch
+  price: Free to download
+  privacy: https://sites.google.com/view/tabata-timer-lp/home
+  shots: 5
+  points:
+    - [Start in one tap, "Use a ready-made preset or a quick timer."]
+    - [Build a routine, "Set the moves, the work and the rest your way."]
+    - [Keep your music on, "Listen while you exercise."]
+    - [Save the session, "Add finished workouts to the Health app."]
+- slug: red-rock-rally
+  group: games
+  name: Red Rock Rally
+  tagline: Clear the ridge, or ease off and land between the flags.
+  intro: Race motocross through 50 courses in ten chapters. Read the wind before a jump, lean into a backflip and line up both wheels.
+  bg: "#a93c1a"
+  fg: "#ffffff"
+  ios: 6846522833
+  play: games.redrock.rally
+  runs: iPhone, iPad and Android
+  price: Free to download
+  privacy: https://sites.google.com/view/redrockmotorally/privacy-policy
+  shots: 6
+  wide: true
+  points:
+    - [Three medals a course, "Every course has its own goal. Go back for a faster time or for every gate."]
+    - [Tricks that count, "Thread the gold rings and ride out the landing."]
+    - [Two bonus challenges, "Blackout Run and Avalanche Escape."]
+- slug: nitro-loop
+  group: games
+  name: Nitro Loop
+  tagline: Eight rally cars, three laps, one perfect exit.
+  intro: Top-down racing with simple touch controls. Find the line, catch the drift and carry your speed onto the next straight.
+  bg: "#2b2023"
+  fg: "#ffffff"
+  ios: 6838171191
+  runs: iPhone and iPad
+  price: Free, no ads or purchases
+  privacy: https://sites.google.com/view/nitro-loop/privacy-policy
+  shots: 5
+  points:
+    - [Six circuits, "Coastal sweepers, desert bends and technical sections, all open from the start."]
+    - [Three ways to race, "Quick races, a championship, and time trials against your own ghost."]
+    - [Built for offline, "No account and no connection needed."]
+- slug: drift-mania
+  group: games
+  name: Drift Mania
+  tagline: Hold the slide for as long as you can.
+  intro: The car accelerates on its own. Hold left or right to turn, let go to straighten, and see how far you get before the barrier.
+  bg: "#5b1c1e"
+  fg: "#ffffff"
+  ios: 6447110310
+  runs: iPhone and iPad
+  price: Free to download
+  rating: "4.5"
+  ratings: "36"
+  shots: 5
+  points:
+    - [12 circuits, "Canyon hairpins, the Highlands, and After Dark by headlight."]
+    - [Chase your best, "Every circuit keeps your longest run, with Game Center leaderboards."]
+    - [Restart in one tap, "Because you will want to."]
+- slug: fastlane-street-racer
+  group: games
+  name: FastLane Street Racer
+  short: FastLane
+  tagline: Dodge the traffic. There is always more traffic.
+  intro: An endless highway full of cars, trucks and drivers who have lost control. Collect coins and buy your next car.
+  bg: "#0f2a31"
+  fg: "#ffffff"
+  ios: 898641514
+  runs: iPhone and iPad
+  price: Free to download
+  privacy: https://sites.google.com/view/fastlane-game/privacy-policy
+  shots: 4
+  points:
+    - [Three modes, "Five lanes, two lanes with oncoming cars, and night."]
+    - [Fill the garage, "Earn coins on the road and unlock new cars."]
+    - [Climb the leaderboard, "Compare your distance with other players."]
+- slug: falcon-lander
+  group: games
+  name: Falcon Lander
+  tagline: Bring the booster home.
+  intro: Pilot a reusable rocket through 40 missions. Feather the throttle, save fuel for the last burn and land on a deck that moves.
+  bg: "#123449"
+  fg: "#ffffff"
+  ios: 1041594750
+  runs: iPhone and iPad
+  price: Free to download
+  rating: "4.3"
+  ratings: "260"
+  note: Falcon Lander is an independent game and is not affiliated with SpaceX.
+  shots: 6
+  wide: true
+  points:
+    - [40 hand-built missions, "Track a ferry, fly into a storm, dock with an orbiting station."]
+    - [120 stars, "Land gently, hit the center of the deck and meet the bonus goal."]
+    - [Leaderboards, "Compete on each mission through Game Center."]
+- slug: archers-revenge
+  group: games
+  name: Archer's Revenge
+  tagline: One bow. A valley to save.
+  intro: A story-driven archery adventure. Ring a bell, string a rope bridge or bring down a walking tower, one shot at a time.
+  bg: "#d98548"
+  fg: "#1b110a"
+  ios: 1017759643
+  runs: iPhone and iPad
+  price: Free to download
+  privacy: https://sites.google.com/view/archers-revenge/privacy-policy
+  shots: 6
+  wide: true
+  points:
+    - [Make your own crossing, "Shoot a rope line and walk it."]
+    - [Read the wind, "Watch the pennants and shape the shot."]
+    - [Aim on the move, "Time your arrows from a drifting ferry."]
+- slug: cargo-ship
+  group: games
+  name: Cargo Ship
+  tagline: Take a container ship through the Suez Canal. Touch nothing.
+  intro: Work the throttle, turn the wheel and reach the finish gate without meeting the banks.
+  bg: "#0c4750"
+  fg: "#ffffff"
+  ios: 1573116409
+  runs: iPhone and iPad
+  price: First 10 passages free
+  privacy: https://docs.google.com/document/d/1YOycGFSL5uheOr5_wh027hjxEQRlGdYGXm2mqY6ZrtM/edit?usp=sharing
+  shots: 3
+  points:
+    - [Five vessels, "Container ship, ferry, speedboat, yacht and cruise ship each turn in their own time."]
+    - [20 passages, "Ten are included. One purchase opens ten more in the Outer Reaches."]
+    - [Portrait or landscape, "Steer whichever way you hold the phone."]
+- slug: super-4096
+  group: games
+  name: Super 4096
+  tagline: Swipe, merge, and reach the golden tile.
+  intro: When two tiles with the same number touch, they become one. Keep going until you get to 4096.
+  bg: "#f6d255"
+  fg: "#2a1a08"
+  ios: 847770916
+  runs: iPhone and iPad
+  price: Free to download
+  rating: "4.6"
+  ratings: "439"
+  shots: 5
+  points:
+    - [Three boards, "Play on 4x4, 5x5 or 6x6."]
+    - [Beat your best, "Every merge raises the score."]
+    - [Play at your pace, "Pick up where you left off."]
+- slug: super-twenty
+  group: games
+  name: Super Twenty
+  tagline: Small tiles. Big ambition.
+  intro: Drag equal numbers together and build your way to 20 while new rows keep pushing up from below.
+  bg: "#ffd27a"
+  fg: "#26200f"
+  ios: 1000427982
+  runs: iPhone and iPad
+  price: Free to download
+  rating: "4.6"
+  ratings: "31"
+  privacy: https://docs.google.com/document/d/1VIZN4OsFn0xSMPzK48PckCr8ovNNNMJ6y6oHPPS0aDc/edit?usp=sharing
+  shots: 5
+  points:
+    - [Find a match, "Every merge climbs one higher."]
+    - [Make room, "New rows keep rising, so stay a move ahead."]
+    - [Set a new best, "Then see whether you can beat it."]
+- slug: game-about-squares
+  group: games
+  name: Super Game About Squares
+  short: Game About Squares
+  tagline: Small moves. Big puzzles.
+  intro: Tap a square to move it one space in the direction of its arrow. Get every square onto its ring.
+  bg: "#1f2744"
+  fg: "#ffffff"
+  ios: 904056608
+  runs: iPhone and iPad
+  price: Free to download
+  privacy: https://docs.google.com/document/d/1rFh1sMzFSkUOQSs7t1JQk8fjw0A1M_xPk9VGoSK2eCc/edit?usp=sharing
+  shots: 5
+  points:
+    - [45 handmade puzzles, "They start simple and grow into long chains of pushes and turns."]
+    - [Think it over, "Undo a move, restart the board or replay a puzzle."]
+    - [Play offline, "Your progress saves as you go."]
+- slug: super-ball
+  group: games
+  name: Super Ball
+  tagline: Aim, bounce and clear the board.
+  intro: A precision brick-breaker with 365 levels, from classic chambers to bombs, keys, lasers and bank shots.
+  bg: "#101630"
+  fg: "#ffffff"
+  ios: 6736870504
+  runs: iPhone and iPad
+  price: Free, with optional ad removal
+  privacy: https://sites.google.com/view/brick-crusher/terms-and-conditions
+  shots: 5
+  points:
+    - [Plan the bounce, "A trajectory preview shows where the shot will go."]
+    - [Four power-ups, "Precision, Reflect, Clear Row and Thunder."]
+    - [365 levels, "Enough for one a day, all year."]
+- slug: squeeze-through
+  group: games
+  name: Squeeze Through a Hole
+  short: Squeeze Through
+  tagline: Less room. More speed.
+  intro: An endless arcade run, one gap at a time. Hold either side to move, lift to stay put.
+  bg: "#2c1b50"
+  fg: "#ffffff"
+  ios: 1452109151
+  runs: iPhone and iPad
+  price: Free to download
+  shots: 5
+  points:
+    - [Find the gap, "The gates tighten and speed up as you go."]
+    - [Beat your best, "See your distance and the gates you cleared."]
+    - [Climb the leaderboard, "Compare distances in Game Center."]

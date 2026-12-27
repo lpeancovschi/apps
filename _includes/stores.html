@@ -1,0 +1,5 @@
+{%- assign a = include.app -%}
+<p class="stores">
+{%- if a.ios %}<a class="btn" href="https://apps.apple.com/app/id{{ a.ios }}">Get it on the App Store</a>{% endif %}
+{%- if a.play %}<a class="btn{% if a.ios %} line{% endif %}" href="https://play.google.com/store/apps/details?id={{ a.play }}">Get it on Google Play</a>{% endif -%}
+</p>

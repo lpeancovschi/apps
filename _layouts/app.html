@@ -1,9 +1,59 @@
 ---
 layout: default
 ---
-<nav><a href="../">All apps</a></nav>
+{%- comment %}
+An app with an entry in _data/apps.yml gets a full page. An app without one gets
+a short support page. `product` in a page's front matter names another slug.
+{% endcomment -%}
+{%- assign here = page.url | remove_first: "/" | split: "/" | first -%}
+{%- assign slug = page.product | default: here -%}
+{%- assign app = site.data.apps | where: "slug", slug | first -%}
+{%- capture local %}{{ here }}/privacy-policy.md{% endcapture -%}
+{%- assign policy = site.pages | where: "path", local | first -%}
+{%- if app -%}
+{%- assign group = site.data.groups | where: "id", app.group | first -%}
+<section class="hero{% if app.wide %} wide{% endif %}">
+<div class="words">
+{% include icon.html root="../" app=app %}
+<h1>{{ app.name | escape }}</h1>
+<p class="tag">{{ app.tagline | escape }}</p>
+<p>{{ app.intro | escape }}</p>
+{% include stores.html app=app %}
+<p class="fine">{{ app.runs }}. {{ app.price }}.{% if app.rating %} Rated {{ app.rating }} out of 5 from {{ app.ratings }} ratings on the US App Store, December 2026.{% endif %}</p>
+</div>
+<div class="shots">
+{% if app.wide %}<img src="../assets/apps/{{ app.slug }}/1.webp" alt="{{ app.name | escape }} on a phone" width="1200" height="552">
+{% else %}<img src="../assets/apps/{{ app.slug }}/1.webp" alt="{{ app.name | escape }} on a phone" width="552" height="1200">
+<img src="../assets/apps/{{ app.slug }}/2.webp" alt="" width="552" height="1200">{% endif %}
+</div>
+</section>
+<section class="points" aria-label="What it does">
+{% for p in app.points %}<div><h2>{{ p[0] | escape }}</h2><p>{{ p[1] | escape }}</p></div>
+{% endfor %}</section>
+{% assign from = 1 %}{% if app.wide %}{% assign from = 2 %}{% elsif app.shots > 3 %}{% assign from = 3 %}{% endif %}<section class="gallery{% if app.wide %} wide{% endif %}" aria-label="Screenshots" tabindex="0">
+{% for i in (from..app.shots) %}<img src="../assets/apps/{{ app.slug }}/{{ i }}.webp" alt="{{ app.name | escape }} screenshot {{ i }} of {{ app.shots }}" loading="lazy" width="{% if app.wide %}1200{% else %}552{% endif %}" height="{% if app.wide %}552{% else %}1200{% endif %}">
+{% endfor %}</section>
+<section class="help" id="support">
+<div><h2>Support</h2><p>Questions, problems or an idea? Email <a href="mailto:{{ site.contact }}?subject={{ app.name | url_encode | replace: '+', '%20' }}">{{ site.contact }}</a>.</p></div>
+<div><h2>Privacy</h2><p>{% if policy %}<a href="privacy-policy">Read the privacy policy</a>.{% elsif app.privacy %}<a href="{{ app.privacy }}">Read the privacy policy</a>.{% else %}<a href="https://apps.apple.com/app/id{{ app.ios }}">See the privacy details on the App Store</a>.{% endif %}</p></div>
+{% if app.note %}<div><h2>Good to know</h2><p>{{ app.note | escape }}</p></div>{% endif %}
+</section>
+{{ content }}
+<section class="group">
+<h2>More in {{ group.name | downcase }}</h2>
+<div class="grid">
+{% assign near = site.data.apps | where: "group", app.group %}{% assign n = 0 %}{% assign seen = false %}
+{% for a in near %}{% if a.slug == app.slug %}{% assign seen = true %}{% elsif seen and n < 4 %}{% include card.html root="../" app=a %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+{% for a in near %}{% if a.slug == app.slug %}{% break %}{% elsif n < 4 %}{% include card.html root="../" app=a %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+</div>
+</section>
+{%- else -%}
+<div class="read">
 <h1>{{ page.app | escape }}</h1>
 {{ content }}
-<p><a href="privacy-policy">Privacy policy</a></p>
 <h2>Support</h2>
 <p>Questions or problems? Email <a href="mailto:{{ site.contact }}">{{ site.contact }}</a>.</p>
+{% if policy %}<h2>Privacy</h2>
+<p><a href="privacy-policy">Read the privacy policy</a>.</p>{% endif %}
+</div>
+{%- endif -%}

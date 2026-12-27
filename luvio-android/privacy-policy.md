@@ -97,7 +97,7 @@ We do not sell personal information or share it for cross-context behavioral adv
 
 ## Changes and contact
 
-Updated policies will appear in the app and on our public privacy-policy page (<https://lpeancovschi.github.io/apps/luvio-android/privacy-policy>) with a revised effective date.
+Updated policies will appear in the app and on our public privacy-policy page (<https://leobuilds.app/luvio-android/privacy-policy>) with a revised effective date.
 
 Luvio  
 appcontactap@gmail.com

@@ -1,26 +1,50 @@
+{%- capture root %}{% include root.html %}{% endcapture -%}
+{%- assign slug = page.product | default: page.url | remove_first: "/" | split: "/" | first -%}
+{%- assign app = nil -%}
+{%- if page.layout == "app" %}{% assign app = site.data.apps | where: "slug", slug | first %}{% endif -%}
+{%- if app %}{% capture title %}{{ app.name }}: {{ app.tagline }}{% endcapture %}{% assign about = app.intro %}{% assign card = app.slug %}
+{%- elsif page.app %}{% capture title %}{{ page.app }} – {{ page.title }}{% endcapture %}{% capture about %}{{ page.title }} for {{ page.app }}.{% endcapture %}{% assign card = "home" %}
+{%- else %}{% assign title = page.title %}{% assign about = page.description | default: site.description %}{% assign card = "home" %}{% endif -%}
+{%- capture path %}{% if app %}/{{ app.slug }}/{% else %}{{ page.url | remove: ".html" | replace: "/index", "/" }}{% endif %}{% endcapture -%}
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.app %}{{ page.app | escape }} – {% endif %}{{ page.title | escape }}</title>
-{% if page.source_id %}<meta name="policy-source" content="{{ page.source_id }}">{% endif %}
-<style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--dim:#5f6066;--line:#dcdce0;--link:#0a58ca}
-@media(prefers-color-scheme:dark){:root{--bg:#161618;--fg:#ececee;--dim:#a5a6ad;--line:#37373c;--link:#7fb2ff}}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem 4rem;overflow-wrap:break-word}
-h1{font-size:2rem;line-height:1.2;margin:0 0 1rem}
-h2{font-size:1.2rem;margin:2rem 0 .4rem}
-p{margin:0 0 1rem}
-a{color:var(--link)}
-nav{margin-bottom:2rem;font-size:.95rem}
-.apps{list-style:none;padding:0;margin:0}
-.apps li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1.5rem;padding:.8rem 0;border-top:1px solid var(--line)}
-.dim{color:var(--dim)}
-</style>
-</head>
-<body><main>
+<title>{{ title | escape }}</title>
+<meta name="description" content="{{ about | escape }}">
+{% if page.source_id %}<meta name="policy-source" content="{{ page.source_id }}">
+{% endif %}<link rel="canonical" href="{{ site.url }}{{ path }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ title | escape }}">
+<meta property="og:description" content="{{ about | escape }}">
+<meta property="og:url" content="{{ site.url }}{{ path }}">
+<meta property="og:image" content="{{ site.url }}/assets/og/{{ card }}.jpg">
+<meta name="twitter:card" content="summary_large_image">
+{% if app.ios %}<meta name="apple-itunes-app" content="app-id={{ app.ios }}">
+{% endif %}<meta name="theme-color" content="{{ app.bg | default: '#ffd02f' }}">
+<link rel="icon" href="{% if app %}{{ root }}assets/apps/{{ app.slug }}/icon.webp{% else %}{{ root }}assets/icon.svg{% endif %}">
+<link rel="preload" href="{{ root }}assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ root }}assets/site.css">
+{% if app %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"{% if app.group == 'games' %}VideoGame{% else %}SoftwareApplication{% endif %}","name":{{ app.name | jsonify }},"description":{{ app.intro | jsonify }},"operatingSystem":{{ app.runs | jsonify }},"applicationCategory":"{% if app.group == 'games' %}GameApplication{% else %}MobileApplication{% endif %}","image":"{{ site.url }}/assets/og/{{ app.slug }}.jpg","url":"{{ site.url }}/{{ app.slug }}/"}
+</script>
+{% endif %}</head>
+<body{% if app %} style="--c:{{ app.bg }};--t:{{ app.fg }}"{% endif %}>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar{% if app %} on-color{% elsif page.url == '/' %} on-home{% endif %}">
+<a class="brand" href="{{ root }}"><img src="{{ root }}assets/icon.svg" alt="" width="32" height="32">{{ site.title }}</a>
+<nav aria-label="Main"><a href="{{ root }}#apps">Apps</a><a href="{{ root }}#games">Games</a><a href="{{ root }}#support">Support</a></nav>
+</header>
+<main id="main"{% if page.layout == "policy" or page.plain %} class="read"{% endif %}>
 {{ content }}
-</main></body>
+</main>
+<footer>
+<p><strong>{{ site.title }}</strong><br>Independent apps and games for phones, tablets and the Mac.</p>
+<p>Questions or problems?<br><a href="mailto:{{ site.contact }}">{{ site.contact }}</a></p>
+<p><a href="{{ root }}">All apps</a><br><a href="{{ root }}#support">Privacy policies and support</a></p>
+<p class="legal">App Store, iPhone, iPad and Mac are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+</body>
 </html>

@@ -1,0 +1,2 @@
+{%- comment %}The way back to the home folder, so that pages work at any address.{% endcomment -%}
+{%- if page.url == "/404.html" -%}/{%- elsif page.url == "/" -%}./{%- else -%}../{%- endif -%}

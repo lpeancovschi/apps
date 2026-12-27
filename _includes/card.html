@@ -1,0 +1,6 @@
+{%- assign a = include.app -%}
+<a class="card{% if a.wide %} wide{% endif %}" href="{{ include.root }}{{ a.slug }}/" style="--c:{{ a.bg }};--t:{{ a.fg }}">
+<span class="top">{% include icon.html root=include.root app=a lazy=true %}<span><strong>{{ a.short | default: a.name | escape }}</strong><small>{{ a.runs }}</small></span></span>
+<span class="say">{{ a.tagline | escape }}</span>
+<span class="peek">{% if a.image %}<img src="{{ include.root }}{{ a.image }}" alt="" loading="lazy" width="660" height="932">{% else %}<img src="{{ include.root }}assets/apps/{{ a.slug }}/{% if a.wide %}card{% else %}1{% endif %}.webp" alt="" loading="lazy"{% unless a.wide %} width="552" height="1200"{% endunless %}>{% endif %}</span>
+</a>

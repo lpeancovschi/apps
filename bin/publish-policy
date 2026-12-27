@@ -3,13 +3,13 @@
 
   bin/publish-policy <slug> "<App name>" <policy.md> [--dry-run]
 
-The live link is https://lpeancovschi.github.io/apps/<slug>/privacy-policy
+The live link is https://leobuilds.app/<slug>/privacy-policy
 Never change a slug after a store or an app links to it.
 """
 import hashlib, json, pathlib, re, subprocess, sys, time, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-BASE = "https://lpeancovschi.github.io/apps/"
+BASE = "https://leobuilds.app/"
 
 def git(*a):
     return subprocess.run(["git", "-C", str(ROOT), *a], check=True, text=True, capture_output=True).stdout.strip()
