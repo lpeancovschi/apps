@@ -2,7 +2,7 @@
 layout: policy
 title: Privacy Policy
 app: "Cantilore: Learn to Sing"
-source_id: "c69cea6d88a7a8d0"
+source_id: "6005431d2723889a"
 ---
 Last updated: December 28, 2026
 
@@ -12,7 +12,7 @@ We do not collect any data from Cantilore. The app has no account, no advertisin
 
 ## Your voice and the microphone
 
-Cantilore uses the microphone to hear you sing, so that it can show your pitch and tell you how each note went. The sound is analysed on your device as you sing. It is not recorded, not saved and not sent anywhere. The microphone is on only while a lesson, a song, an exercise or the pitch lane is open and listening.
+Cantilore uses the microphone to hear you sing, so that it can show your pitch and tell you how each note went. The sound is analyzed on your device as you sing. It is not recorded, not saved and not sent anywhere. The microphone is on only while a lesson, a song, an exercise or the pitch lane is open and listening.
 
 You can refuse the microphone or turn it off in your device's settings. Cantilore then cannot hear you, but you can still listen to the lessons and songs.
 
@@ -26,7 +26,7 @@ If you back up your device, for example to iCloud or to your Google account, thi
 
 Apple or Google handles the payment for Cantilore Pro. We do not receive your name, address or card details. Apple and Google may give us sales reports that do not identify you.
 
-On Android, the part of the app that talks to Google Play about purchases is made by Google. It can send Google technical information about purchases and errors. This never includes your singing or what you practise. Google handles it under [Google's privacy policy](https://policies.google.com/privacy).
+On Android, the part of the app that talks to Google Play about purchases is made by Google. It can send Google technical information about purchases and errors. This never includes your singing or what you practice. Google handles it under [Google's privacy policy](https://policies.google.com/privacy).
 
 ## Links
 
