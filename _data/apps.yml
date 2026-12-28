@@ -197,6 +197,23 @@
   own_page: true
   image: remoty/terminal-light.webp
   shots: 1
+- slug: lightwell
+  group: create
+  name: "Lightwell: Pro Camera"
+  short: Lightwell
+  tagline: See the photo before you take it.
+  intro: A camera with film-inspired looks drawn live in the viewfinder, and every manual control under your thumb when you want it. Each photo keeps its original, so you can change the look later.
+  bg: "#ffb42e"
+  fg: "#1a1206"
+  runs: iPhone and Android
+  price: Coming soon, free with an optional subscription
+  note: The scenes in these screenshots are computer-generated.
+  shots: 6
+  points:
+    - [17 looks at once, "Open the contact sheet and see your scene in every look, live. Grain, glow and tone go into the photo, not only the preview."]
+    - [Take over, "Set ISO, shutter, focus and white balance on a dial that clicks. Zebras, a waveform and false color show the light."]
+    - [Change your mind, "Every photo keeps its original. Swap the look, turn it down or take it off again."]
+    - [Keep it to yourself, "No account, no ads and no tracking. Your photos stay on your phone."]
 - slug: foton
   group: create
   name: "Foton: Pro Photo Editor"
