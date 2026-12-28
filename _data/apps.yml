@@ -76,6 +76,23 @@
     - [Play songs you know, "Slow them down, change the key, use a capo and loop the hard bars. Or paste in your own lyrics and chords."]
     - [Jam with a band, "Pick from 12 styles with bass, drums and rhythm guitar, and see the notes that fit as the chords change."]
     - [Works offline, "What you play is analyzed on your device and never leaves it."]
+- slug: cantilore
+  group: music
+  name: "Cantilore: Learn to Sing"
+  short: Cantilore
+  tagline: Singing lessons that listen.
+  intro: Sing a note and watch your voice draw a line of light. Cantilore finds your range, sets every exercise and song to fit it, and tells you how close each note was.
+  bg: "#b692ff"
+  fg: "#150c22"
+  runs: iPhone, iPad, Mac and Android
+  price: Coming soon, free with an optional subscription
+  note: The 24 songs are folk songs, hymns and classical melodies in the public domain. With headphones on, a piano plays along.
+  shots: 7
+  points:
+    - [See your voice, "Your pitch is drawn as you sing. Each note is judged for pitch and timing, right after the phrase."]
+    - [Set to fit your voice, "Find your range once. Lessons, warm-ups and all 24 songs move into the notes you can sing."]
+    - [Learn step by step, "36 short lessons go from matching one note to reading music and holding your own part in harmony."]
+    - [Keep it to yourself, "Your voice is analyzed on the device and never leaves it. No account, no ads and no tracking."]
 - slug: luvio
   group: music
   name: Luvio
