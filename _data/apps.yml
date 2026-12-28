@@ -591,3 +591,19 @@
     - [Find the gap, "The gates tighten and speed up as you go."]
     - [Beat your best, "See your distance and the gates you cleared."]
     - [Climb the leaderboard, "Compare distances in Game Center."]
+- slug: boardfolk
+  group: games
+  name: "Boardfolk: Chess, Go & More"
+  short: Boardfolk
+  tagline: Twelve classic board games. Play the computer, a friend or the world.
+  intro: Chess, checkers, Go, Reversi, backgammon and seven more, each against a computer opponent with six levels. Go online for a quick match, or open a private room and send your friends its code.
+  bg: "#3949ab"
+  fg: "#ffffff"
+  runs: iPhone, iPad and Android
+  price: Coming soon, free with no ads or purchases
+  shots: 8
+  points:
+    - [Pick your opponent, "The computer plays every game on six levels, from first steps to a real fight. Ask for a hint, or take a move back."]
+    - [Play friends anywhere, "Open a private room, share its code and chat while you play. Some games seat up to six."]
+    - [Find a match, "Quick games against players near your strength, with clocks and a rating for each game."]
+    - [Nothing in the way, "No ads, no purchases and no sign-up. Without a connection you can still play the computer or pass the phone around."]
