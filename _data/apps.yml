@@ -93,6 +93,24 @@
     - [Set to fit your voice, "Find your range once. Lessons, warm-ups and all 24 songs move into the notes you can sing."]
     - [Learn step by step, "36 short lessons go from matching one note to reading music and holding your own part in harmony."]
     - [Keep it to yourself, "Your voice is analyzed on the device and never leaves it. No account, no ads and no tracking."]
+- slug: violark
+  group: music
+  name: "Violark: Learn Violin"
+  short: Violark
+  tagline: Violin lessons that hear you.
+  intro: Stand your phone on the music stand and play. Violark shows how many millimeters a finger is off, how even your bow is and what to try next, and it starts each exercise when you do.
+  bg: "#b5dcf2"
+  fg: "#12263a"
+  runs: iPhone, iPad, Mac and Android
+  price: Coming soon, free with an optional subscription
+  note: It hears you, but it cannot see you. How you hold the violin and the bow is for you to check, and the lessons say what to look for.
+  shots: 8
+  points:
+    - [Fingers in millimeters, "A close-up of the fingerboard shows where each finger landed and which way to move it, for every violin from 1/8 to 4/4."]
+    - [A bow you can see, "Every stroke becomes a ribbon, thick where it is loud. You see where it shakes, fades or stops too early."]
+    - [44 lessons and 31 pieces, "From the first plucked string to third position, vibrato and fiddle tunes."]
+    - [Practice without a free hand, "One session a day of 10, 20 or 30 minutes: tuning, bow, scale, lesson and a piece, one leading to the next."]
+    - [Nothing leaves your device, "Your playing is analyzed where you play it. No account, no ads and no tracking."]
 - slug: luvio
   group: music
   name: Luvio
