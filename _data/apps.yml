@@ -180,6 +180,23 @@
   own_page: true
   image: remoty/terminal-light.webp
   shots: 1
+- slug: foton
+  group: create
+  name: "Foton: Pro Photo Editor"
+  short: Foton
+  tagline: Careful color and light, from the first look to the final file.
+  intro: A photo editor for people who care about the details. Adjust light, color and small areas on the phone, tablet or Mac, and change any step later. Your original stays as it was.
+  bg: "#1d1a17"
+  fg: "#ffffff"
+  runs: iPhone, iPad, Mac and Android
+  price: Coming soon, free with an optional subscription
+  note: The landscapes in these screenshots are computer-generated.
+  shots: 5
+  points:
+    - [Shape the light, "Exposure, curves, an eight-color mixer and color grading, with a histogram that follows every change."]
+    - [Edit one part, "Mask an area with a gradient or a brush, or by brightness or color. Combine masks to fit what you need."]
+    - [Look through a set, "Flag, rate and compare photos, then export at full size or for the web."]
+    - [Keep it to yourself, "No account, no ads and no tracking. Foton never uploads your photos."]
 - slug: maquette
   group: create
   name: Maquette
