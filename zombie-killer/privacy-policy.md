@@ -2,7 +2,7 @@
 layout: policy
 title: Privacy Policy
 app: "Zombie Killer"
-source_id: "02700e554658af0c"
+source_id: "ae9b35ad86e772fa"
 ---
 Last updated: December 29, 2026
 
@@ -18,7 +18,7 @@ Your settings, records, trophies and the run you can continue are saved in the g
 
 ## The purchase
 
-The first ten waves are free and one payment unlocks the rest. Apple or Google handles the payment under its own privacy policy. We never see your name, email address or card details. The game keeps a note on your device that the full game is unlocked, and asks the store again when it starts, so that a purchase can be restored or a refund taken into account.
+The whole game is free. When your survivor falls, you can start a new run for nothing, or pay for a continue and go on with the same run. You can do that as often as you like. Apple or Google handles the payment under its own privacy policy. We never see your name, email address or card details. The game keeps a note on your device of the continues you have bought and not used yet and of the purchases it has already counted. When it starts, it asks the store whether a purchase is still open, so that nothing you paid for gets lost.
 
 ## Permissions
 
