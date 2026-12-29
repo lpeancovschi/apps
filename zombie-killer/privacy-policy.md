@@ -2,7 +2,7 @@
 layout: policy
 title: Privacy Policy
 app: "Zombie Killer"
-source_id: "7b4da4a6bb19d603"
+source_id: "147a7c387026a45b"
 ---
 Last updated: December 29, 2026
 
@@ -10,15 +10,19 @@ Zombie Killer is an offline wave-survival game for iPhone, iPad, Android and Mac
 
 ## Summary
 
-The game does not collect any information about you. There is no account, there are no ads, no analytics and no purchases, and the game never connects to a server of ours or anyone else's.
+The game does not collect any information about you. There is no account, there are no ads and no analytics, and the game never connects to a server of ours. On iPhone, iPad and Android it asks the App Store or Google Play about the one optional purchase, and nothing else.
 
 ## What stays on your device
 
 Your settings, records, trophies and the run you can continue are saved in the game's own folder on your device. We cannot see them. If you back up your device, your backup provider may include them. Deleting the game deletes them from the device.
 
+## The purchase
+
+On iPhone, iPad and Android the first ten waves are free and one payment unlocks the rest. Apple or Google handles the payment under its own privacy policy. We never see your name, email address or card details. The game keeps a note on your device that the full game is unlocked, and asks the store again when it starts, so that a purchase can be restored or a refund taken into account. The Mac version sells nothing.
+
 ## Permissions
 
-On Android the game uses the vibration permission for a short buzz when you are hit. You can turn it off in the settings. The game asks for nothing else on any device: no camera, microphone, location, contacts or photos.
+On Android the game uses the vibration permission for a short buzz when you are hit. You can turn it off in the settings. It also uses the network and Google Play billing permissions, only for the purchase. The game asks for nothing else on any device: no camera, microphone, location, contacts or photos.
 
 ## Links
 
@@ -26,7 +30,7 @@ The settings contain a link to this page, which opens in your web browser. The b
 
 ## App stores
 
-Apple and Google may give us general figures about downloads and crashes, depending on your device settings. We do not receive your name or contact details with them.
+Apple and Google may give us general figures about downloads, sales and crashes, depending on your device settings. We do not receive your name or contact details with them.
 
 ## Children
 
