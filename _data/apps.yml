@@ -113,6 +113,22 @@
     - [44 lessons and 31 pieces, "From the first plucked string to third position, vibrato and fiddle tunes."]
     - [Practice without a free hand, "One session a day of 10, 20 or 30 minutes: tuning, bow, scale, lesson and a piece, one leading to the next."]
     - [Nothing leaves your device, "Your playing is analyzed where you play it. No account, no ads and no tracking."]
+- slug: dulcet
+  group: music
+  name: "Dulcet: Pocket Synth"
+  short: Dulcet
+  tagline: Hold a chord. Strum it.
+  intro: A pocket synthesizer for two hands. A strip of strings follows the pad you hold, the pads always stay in key, and one thumb shapes the tone. Add a groove, loop a part and record the take.
+  bg: "#3fb8af"
+  fg: "#0c0b0a"
+  runs: iPhone, iPad and Android soon
+  price: Free, with an optional subscription
+  shots: 8
+  points:
+    - [Strings that follow you, "Hold a pad and the strings tune to its chord. Strum them all or pluck one. On a folding phone held half open, they sit in the fold."]
+    - [Always in key, "12 keys and 18 scales, as single notes or chords, with expression for every finger."]
+    - [A whole band, "12 drum grooves, an arpeggiator and a looper with up to 8 layers, each with its own sound."]
+    - [Yours alone, "No account, no ads and no tracking. What you play stays on your device."]
 - slug: luvio
   group: music
   name: Luvio
