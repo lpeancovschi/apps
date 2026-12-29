@@ -259,8 +259,9 @@
   intro: A photo editor for people who care about the details. Adjust light, color and small areas on the phone, tablet or Mac, and change any step later. Your original stays as it was.
   bg: "#1d1a17"
   fg: "#ffffff"
-  runs: iPhone, iPad, Mac and Android
-  price: Coming soon, free with an optional subscription
+  ios: 6852966193
+  runs: iPhone and iPad now, Mac and Android soon
+  price: Free, with an optional subscription
   note: The landscapes in these screenshots are computer-generated.
   shots: 5
   points:
