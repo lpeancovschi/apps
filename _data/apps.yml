@@ -407,6 +407,22 @@
     - [Build a routine, "Set the moves, the work and the rest your way."]
     - [Keep your music on, "Listen while you exercise."]
     - [Save the session, "Add finished workouts to the Health app."]
+- slug: zombie-killer
+  group: games
+  name: "Zombie Killer: No Cure"
+  tagline: Twenty waves. One survivor. No cure.
+  intro: Your weapons fire on their own, so all you do is move, stay alive and grab the scrap. Spend it between waves on a build that gets out of hand in the best way.
+  bg: "#33182a"
+  fg: "#ffffff"
+  runs: iPhone, iPad, Mac and Android
+  price: Free, without ads or purchases
+  shots: 5
+  wide: true
+  points:
+    - [10 survivors, "Each one plays differently, from a slow tank to an army of one weapon."]
+    - [22 weapons, "Carry six, fuse identical pairs into stronger tiers and match families for a bonus."]
+    - [Three bosses, "Meet The Butcher, the Hazmat Hulk and, on wave 20, Patient Zero."]
+    - [Plays offline, "One thumb is enough, gamepads work too, and every run is saved after each wave."]
 - slug: red-rock-rally
   group: games
   name: Red Rock Rally

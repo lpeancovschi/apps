@@ -1,5 +1,5 @@
 ---
 layout: app
 title: Support
-app: "Zombie Killer"
+app: "Zombie Killer: No Cure"
 ---
