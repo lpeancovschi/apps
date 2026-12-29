@@ -225,8 +225,9 @@
   intro: A camera with film-inspired looks drawn live in the viewfinder, and every manual control under your thumb when you want it. Each photo keeps its original, so you can change the look later.
   bg: "#ffb42e"
   fg: "#1a1206"
-  runs: iPhone and Android
-  price: Coming soon, free with an optional subscription
+  play: com.home.lightwell
+  runs: Android now, iPhone soon
+  price: Free, with an optional subscription
   note: The scenes in these screenshots are computer-generated.
   shots: 6
   points:
