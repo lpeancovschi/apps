@@ -84,8 +84,9 @@
   intro: Sing a note and watch your voice draw a line of light. Cantilore finds your range, sets every exercise and song to fit it, and tells you how close each note was.
   bg: "#f4e4c1"
   fg: "#07171b"
-  runs: iPhone, iPad, Mac and Android
-  price: Coming soon, free with an optional subscription
+  play: com.home.cantilore
+  runs: Android now, iPhone, iPad and Mac soon
+  price: Free, with an optional subscription
   note: The 24 songs are folk songs, hymns and classical melodies in the public domain. With headphones on, a piano plays along.
   shots: 7
   points:
@@ -101,8 +102,9 @@
   intro: Stand your phone on the music stand and play. Violark shows how many millimeters a finger is off, how even your bow is and what to try next, and it starts each exercise when you do.
   bg: "#b5dcf2"
   fg: "#12263a"
-  runs: iPhone, iPad, Mac and Android
-  price: Coming soon, free with an optional subscription
+  play: com.home.violark
+  runs: Android now, iPhone, iPad and Mac soon
+  price: Free, with an optional subscription
   note: It hears you, but it cannot see you. How you hold the violin and the bow is for you to check, and the lessons say what to look for.
   shots: 8
   points:
