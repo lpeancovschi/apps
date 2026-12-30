@@ -233,6 +233,22 @@
   own_page: true
   image: remoty/terminal-light.webp
   shots: 1
+- slug: filbert
+  group: create
+  name: "Filbert: Paint & Sketch"
+  short: Filbert
+  tagline: Paint, sketch and get a little better every day.
+  intro: A painting studio for people who paint for a living and for people who want to get better at it. It has the brushes, layers and guides of a professional app, and short drills that train your hand.
+  bg: "#f0672a"
+  fg: "#17100c"
+  runs: iPhone, iPad and Android soon
+  price: Free, with an optional subscription
+  shots: 8
+  points:
+    - [Paint that behaves like paint, "150 brushes in 12 sets. Wet paint picks up the color underneath and mixes like pigment, so blue and yellow make green."]
+    - [Guides you can trust, "Perspective grids, rulers, French curves and symmetry. Pause at the end of a stroke and it snaps to a clean shape."]
+    - [See what a teacher sees, "Study your picture in gray values, squint at it, mirror it, or lay composition lines over it."]
+    - [Yours alone, "No account, no ads and no tracking. Your paintings stay on your device."]
 - slug: lightwell
   group: create
   name: "Lightwell: Pro Camera"
