@@ -267,6 +267,24 @@
     - [Take over, "Set ISO, shutter, focus and white balance on a dial that clicks. Zebras, a waveform and false color show the light."]
     - [Change your mind, "Every photo keeps its original. Swap the look, turn it down or take it off again."]
     - [Keep it to yourself, "No account, no ads and no tracking. Your photos stay on your phone."]
+- slug: cutwright
+  group: create
+  name: "Cutwright: Video Editor"
+  short: Cutwright
+  tagline: Cut the story, grade it, mix it and deliver it, all on your Mac.
+  intro: A professional video editor made for Apple silicon. Trim on a full timeline, build effects from nodes, shape the color on wheels and curves, and mix the sound without leaving the app.
+  bg: "#14162a"
+  fg: "#ffffff"
+  runs: Mac with Apple silicon, soon
+  price: Free, with an optional subscription
+  note: The landscapes in these screenshots are computer-generated.
+  shots: 4
+  wide: true
+  points:
+    - [Cut with precision, "Ripple, roll, slip and slide on a full timeline, with keyframes, speed ramps, titles and transitions."]
+    - [Grade like a colorist, "Wheels, curves, a qualifier and windows on a graph of nodes, with scopes beside the picture."]
+    - [Finish for free, "Edit without limits and export in Full HD with no watermark. Cutwright Pro adds 4K, ProRes and HDR, stabilization, tracking, masks and subtitles from speech."]
+    - [Keep it to yourself, "No account, no ads and no analytics. Your footage stays on your Mac."]
 - slug: foton
   group: create
   name: "Foton: Pro Photo Editor"
