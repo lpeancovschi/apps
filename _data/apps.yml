@@ -477,6 +477,22 @@
     - [22 weapons, "Carry six, fuse identical pairs into stronger tiers and match families for a bonus."]
     - [Three bosses, "Meet The Butcher, the Hazmat Hulk and, on wave 20, Patient Zero. Then the waves keep coming."]
     - [Plays offline, "One thumb is enough, gamepads work too, and every run is saved after each wave."]
+- slug: lanternfell
+  group: games
+  name: Lanternfell
+  tagline: Ski down a mountain that never ends, by lantern light.
+  intro: You are a lamplighter on skis. Carry the last flame downhill, light the dark beacons on the way, and spend a flame to open your wing and fly.
+  bg: "#1b2050"
+  fg: "#ffffff"
+  runs: iPhone, iPad, Mac and Android
+  price: Free, with new looks to buy if you want them. No ads
+  shots: 6
+  wide: true
+  points:
+    - [A living mountain, "Days turn into nights, with snow, rain, fog, lightning and northern lights over five lands."]
+    - [More than a slope, "Hop across paper lanterns, ride the roof of a steam train and slide along strings of light."]
+    - [Every flame counts, "Carry up to three. One lets you fly, and one saves you from a fall."]
+    - [Calm when you want it, "Stillness is a mode without points and without an end. The whole game plays offline."]
 - slug: red-rock-rally
   group: games
   name: Red Rock Rally
