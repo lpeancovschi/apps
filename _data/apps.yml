@@ -271,11 +271,11 @@
   group: create
   name: "Cutwright: Video Editor"
   short: Cutwright
-  tagline: Cut the story, grade it, mix it and deliver it, all on your Mac.
-  intro: A professional video editor made for Apple silicon. Trim on a full timeline, build effects from nodes, shape the color on wheels and curves, and mix the sound without leaving the app.
+  tagline: Cut the story, grade it, mix it and deliver it, at your desk or on your phone.
+  intro: On the Mac, a professional video editor with a full timeline, node effects, color wheels and a mixer. On the phone and tablet, an editor for your thumb, made for cutting long recordings down and posting them.
   bg: "#14162a"
   fg: "#ffffff"
-  runs: Mac with Apple silicon, soon
+  runs: Mac, iPhone, iPad and Android, soon
   price: Free, with an optional subscription
   note: The landscapes in these screenshots are computer-generated.
   shots: 4
@@ -283,7 +283,7 @@
   points:
     - [Cut with precision, "Ripple, roll, slip and slide on a full timeline, with keyframes, speed ramps, titles and transitions."]
     - [Grade like a colorist, "Wheels, curves, a qualifier and windows on a graph of nodes, with scopes beside the picture."]
-    - [Finish for free, "Edit without limits and export in Full HD with no watermark. Cutwright Pro adds 4K, ProRes and HDR, stabilization, tracking, masks and subtitles from speech."]
+    - [Finish for free, "Edit without limits and export in Full HD with no watermark. Cutwright Pro adds 4K and more: on the Mac also ProRes and HDR, stabilization, tracking, masks and subtitles from speech."]
     - [Keep it to yourself, "No account, no ads and no analytics. Your footage stays on your Mac."]
 - slug: foton
   group: create
