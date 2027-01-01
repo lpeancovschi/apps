@@ -705,8 +705,9 @@
   intro: Chess, checkers, Go, Reversi, backgammon and seven more, each against a computer opponent with six levels. Go online for a quick match, or open a private room and send your friends its code.
   bg: "#3949ab"
   fg: "#ffffff"
+  ios: 6853782070
   play: com.home.boardfolk
-  runs: Android now, iPhone and iPad soon
+  runs: iPhone, iPad and Android
   price: Free, with no ads or purchases
   shots: 8
   points:
