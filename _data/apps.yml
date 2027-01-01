@@ -477,6 +477,22 @@
     - [22 weapons, "Carry six, fuse identical pairs into stronger tiers and match families for a bonus."]
     - [Three bosses, "Meet The Butcher, the Hazmat Hulk and, on wave 20, Patient Zero. Then the waves keep coming."]
     - [Plays offline, "One thumb is enough, gamepads work too, and every run is saved after each wave."]
+- slug: blot-twist
+  group: games
+  name: Blot Twist
+  tagline: Save the spilled ink before the bookworm eats the page.
+  intro: Somebody spilled the ink, and it came alive. Lead a swarm of wide-eyed drops through an old pop-up book while a giant bookworm eats the pages behind you.
+  bg: "#4a2f7a"
+  fg: "#ffffff"
+  runs: iPhone, iPad, Mac and Android
+  price: Free, with refills and special inks to buy if you want them. No ads
+  shots: 6
+  wide: true
+  points:
+    - [Loose or heavy, "Hold one side to fly. Hold both, and the swarm melts into one blob that rolls, tears paper and puts out fire."]
+    - [A book that fights back, "30 levels with scissors, staplers, magnets, shredders, paper seas and burning pages."]
+    - [Always another page, "The endless book mixes its rooms anew every time, and the page of the day is the same for everybody."]
+    - [Free levels, "All 30 levels and their bookmarks are free. The whole game plays offline."]
 - slug: lanternfell
   group: games
   name: Lanternfell
