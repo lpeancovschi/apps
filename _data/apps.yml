@@ -484,7 +484,8 @@
   intro: Small, masked and knitted from head to toe. Jump off the last roof, throw your thread at a crane or a passing balloon, swing low and let go on the way up to fly.
   bg: "#e8402a"
   fg: "#17181c"
-  runs: iPhone, iPad, Mac and Android
+  play: com.home.skyknit
+  runs: Android now, iPhone, iPad and Mac soon
   price: Free, with extra chances and outfits to buy if you want them. No ads
   shots: 6
   wide: true
