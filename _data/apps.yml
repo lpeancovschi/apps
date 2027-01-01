@@ -477,6 +477,22 @@
     - [22 weapons, "Carry six, fuse identical pairs into stronger tiers and match families for a bonus."]
     - [Three bosses, "Meet The Butcher, the Hazmat Hulk and, on wave 20, Patient Zero. Then the waves keep coming."]
     - [Plays offline, "One thumb is enough, gamepads work too, and every run is saved after each wave."]
+- slug: skyknit
+  group: games
+  name: Skyknit
+  tagline: Swing across a foggy city on a single red thread.
+  intro: Small, masked and knitted from head to toe. Jump off the last roof, throw your thread at a crane or a passing balloon, swing low and let go on the way up to fly.
+  bg: "#e8402a"
+  fg: "#17181c"
+  runs: iPhone, iPad, Mac and Android
+  price: Free, with extra chances and outfits to buy if you want them. No ads
+  shots: 6
+  wide: true
+  points:
+    - [Find your swing, "Hold to throw the thread, let go to fly. Speed carries over from one swing to the next."]
+    - [A city full of eyes, "Six districts of barbed cables, brambles, drifters and watchers, and something very tall behind them."]
+    - [Never the same twice, "Every run builds a new city and remembers how far you got."]
+    - [Dressed for it, "Win outfits by distance or pick a special one in the wool shop, each with a thread to match."]
 - slug: blot-twist
   group: games
   name: Blot Twist
