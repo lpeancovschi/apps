@@ -294,7 +294,8 @@
   bg: "#1d1a17"
   fg: "#ffffff"
   ios: 6852966193
-  runs: iPhone and iPad now, Mac and Android soon
+  play: com.home.foton
+  runs: iPhone, iPad and Android now, Mac soon
   price: Every editing tool is free, exporting needs a subscription
   note: The landscapes in these screenshots are computer-generated.
   shots: 5
