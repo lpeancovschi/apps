@@ -370,6 +370,22 @@
     - [Every page, "Work across multipage PDFs and add more pages from your files."]
     - [Stays editable, "Projects live in a searchable library on your device, and originals are never overwritten."]
     - [Ready to share, "Export every page as a PDF, or the current one as PNG or JPEG."]
+- slug: hearten
+  group: life
+  name: "Hearten: Readiness & Sleep"
+  short: Hearten
+  tagline: Know when to push and when to rest.
+  intro: Each morning Hearten looks at how your body recovered overnight and tells you what today can take. It compares your heart rate, HRV and sleep with your own usual range, not with an average person's.
+  bg: "#e0305f"
+  fg: "#ffffff"
+  runs: iPhone, iPad, Mac, Apple Watch and Android soon
+  price: Free, with an optional subscription
+  shots: 6
+  points:
+    - [One clear answer, "A readiness score, a strain target for the day and a bedtime for tonight, each with the reasons behind it."]
+    - [Works with what you wear, "Reads Apple Health and Health Connect, opens workout files from Garmin and others, and connects to Bluetooth chest straps."]
+    - [On your wrist, "Record a workout on Apple Watch with live heart rate zones, and feel a tap when you reach today's target."]
+    - [Yours alone, "No account, no ads and no tracking. Your health data stays on your devices."]
 - slug: plant-care
   group: life
   name: Plant Care
