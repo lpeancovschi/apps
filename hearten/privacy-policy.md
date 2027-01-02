@@ -2,7 +2,7 @@
 layout: policy
 title: Privacy Policy
 app: "Hearten: Readiness & Sleep"
-source_id: "a6c3eaa6c14f1185"
+source_id: "0c2c947f4923e495"
 ---
 Last updated: January 2, 2027
 
@@ -12,7 +12,7 @@ We do not collect any data from Hearten. The app has no account, no advertising,
 
 ## Health data
 
-With your permission, Hearten reads health data from Apple Health or Health Connect: heart rate, resting heart rate, heart rate variability, sleep, breathing rate, blood oxygen, temperature, blood pressure, VO2 max, steps, distance, energy, workouts, weight and height, and on Apple devices also time in daylight, date of birth and sex. It uses them only to calculate and show your scores, trends and reports.
+With your permission, Hearten reads health data from Apple Health or Health Connect: heart rate, resting heart rate, heart rate variability, sleep, breathing rate, blood oxygen, temperature, blood pressure, VO2 max, steps, distance, energy, workouts and weight, and on Apple devices also time in daylight, date of birth and sex. It uses them only to calculate and show your scores, trends and reports.
 
 All calculations are made on your device. Hearten never uses health data for advertising and never shares or sells it.
 
