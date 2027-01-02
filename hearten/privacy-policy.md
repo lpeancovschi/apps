@@ -1,10 +1,10 @@
 ---
 layout: policy
 title: Privacy Policy
-app: "Hearten"
-source_id: "da22c5a370be9961"
+app: "Hearten: Readiness & Sleep"
+source_id: "a6c3eaa6c14f1185"
 ---
-Last updated: January 1, 2027
+Last updated: January 2, 2027
 
 This policy covers Hearten for iPhone, iPad, Mac, Apple Watch and Android.
 
@@ -45,6 +45,10 @@ Reminders are off until you turn them on. They are created on your device.
 ## Subscriptions
 
 Apple or Google handles payments for Hearten Pro. We do not receive your name, address or card details. They may give us sales reports that do not identify you. On Android, Google's billing software is part of the app and connects to Google for this purpose. Google may receive technical information about the purchase process under [Google's privacy policy](https://policies.google.com/privacy). It does not receive your health data.
+
+## Ratings
+
+From time to time Hearten shows the rating card of the App Store or Google Play. The card belongs to the store: if you leave a rating or a review, it goes to Apple or Google and is published under your store account. Hearten does not learn whether you rated it.
 
 ## Children
 
